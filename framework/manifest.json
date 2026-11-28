@@ -167,7 +167,29 @@
         "feedback",
         "lifecycle"
       ]
+    },
+    {
+      "id": "srf.extension.batch-observation",
+      "path": "extensions/batch-observation.md",
+      "kind": "extension",
+      "requires": [
+        "srf.governance"
+      ],
+      "triggers": [
+        "batch-observation"
+      ]
     }
   ],
-  "assets": []
+  "assets": [
+    {
+      "path": "knowledge/representative-validation.md",
+      "kind": "reference",
+      "owner": "srf.professional"
+    },
+    {
+      "path": "templates/verification-handoff.md",
+      "kind": "template",
+      "owner": "srf.professional"
+    }
+  ]
 }
