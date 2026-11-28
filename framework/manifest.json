@@ -89,6 +89,28 @@
       ]
     },
     {
+      "id": "srf.professional",
+      "path": "capabilities/common.md",
+      "kind": "capability",
+      "requires": [
+        "srf.governance"
+      ],
+      "triggers": [
+        "professional"
+      ]
+    },
+    {
+      "id": "srf.requirements",
+      "path": "capabilities/requirements.md",
+      "kind": "capability",
+      "requires": [
+        "srf.professional"
+      ],
+      "triggers": [
+        "requirements"
+      ]
+    },
+    {
       "id": "srf.lifecycle",
       "path": "evolution/lifecycle.md",
       "kind": "evolution",

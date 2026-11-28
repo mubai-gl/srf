@@ -1,6 +1,6 @@
 # SRF · 通用软件研发协作框架
 
-SRF 自身的研发主仓库。研发设计阶段已结项，现进入最小内核实施；尚未形成可部署的正式框架。
+SRF 自身的研发主仓库。研发进度与批准状态以 [唯一研发状态](management/PROJECT_STATE.md) 为准；运行源文件不等于可部署的正式框架。
 
 最高设计要求：框架内部可以复杂，但用户使用起来必须简单；框架变更必须可定位、可控制、可验证、可恢复。
 
@@ -15,7 +15,7 @@ SRF 自身的研发主仓库。研发设计阶段已结项，现进入最小内�
 | 正式需求 | [需求规格](docs/project/SRF_REQUIREMENTS_SPECIFICATION.md) |
 | 详细设计 | [详细设计](docs/architecture/SRF_DETAILED_DESIGN.md) |
 | 文件与协议 | [文件与协议设计](docs/architecture/SRF_FILE_PROTOCOL_DESIGN.md) |
-| 内核试验源 | [实际模块索引](framework/manifest.json)（非已激活入口或正式发布） |
+| 运行源索引 | [实际模块索引](framework/manifest.json)（非已激活入口或正式发布） |
 | 仓库组织 | [目录规划](docs/architecture/SRF_REPOSITORY_LAYOUT.md) |
 | 研发现场 | [当前状态](management/PROJECT_STATE.md) |
 | GPT Project | [研发中心指令](instructions/SRF_PROJECT_INSTRUCTIONS.md) |
