@@ -145,6 +145,18 @@
       ]
     },
     {
+      "id": "srf.delivery",
+      "path": "capabilities/delivery.md",
+      "kind": "capability",
+      "requires": [
+        "srf.professional"
+      ],
+      "triggers": [
+        "delivery",
+        "maintenance"
+      ]
+    },
+    {
       "id": "srf.lifecycle",
       "path": "evolution/lifecycle.md",
       "kind": "evolution",
