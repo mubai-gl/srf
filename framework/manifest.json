@@ -122,6 +122,29 @@
       ]
     },
     {
+      "id": "srf.development",
+      "path": "capabilities/development.md",
+      "kind": "capability",
+      "requires": [
+        "srf.professional"
+      ],
+      "triggers": [
+        "development",
+        "review"
+      ]
+    },
+    {
+      "id": "srf.testing",
+      "path": "capabilities/testing.md",
+      "kind": "capability",
+      "requires": [
+        "srf.professional"
+      ],
+      "triggers": [
+        "testing"
+      ]
+    },
+    {
       "id": "srf.lifecycle",
       "path": "evolution/lifecycle.md",
       "kind": "evolution",
