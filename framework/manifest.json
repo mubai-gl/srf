@@ -111,6 +111,17 @@
       ]
     },
     {
+      "id": "srf.design",
+      "path": "capabilities/design.md",
+      "kind": "capability",
+      "requires": [
+        "srf.professional"
+      ],
+      "triggers": [
+        "design"
+      ]
+    },
+    {
       "id": "srf.lifecycle",
       "path": "evolution/lifecycle.md",
       "kind": "evolution",
